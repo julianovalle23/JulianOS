@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>julianOS v2.0 | Human Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- FONDO ANIMADO -->
+    <div class="cyber-grid"></div>
+    <div class="scanline"></div>
+
+    <!-- 1. BOOT SCREEN -->
+    <div id="boot-screen">
+        <div class="boot-container">
+            <div class="logo-ascii">
+<pre>
+  _  _  _  _  _  _  _  _ 
+ | || || || || || || || |
+ |__||__||__||__||__||__|
+ |  |  |  |  |  |  |  |  |
+ |__||__||__||__||__||__|
+</pre>
+            </div>
+            <div id="boot-log"></div>
+            <div class="loader-bar"><div class="loader-fill"></div></div>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">julianOS <span class="version">v2.0</span></div>
+        <ul class="nav-links">
+            <li><a href="#kernel"><i class="fas fa-microchip"></i> Kernel</a></li>
+            <li><a href="#apps"><i class="fas fa-th-large"></i> Skills</a></li>
+            <li><a href="#balance"><i class="fas fa-heartbeat"></i> Balance</a></li>
+            <li><a href="#roadmap"><i class="fas fa-map-signs"></i> Roadmap</a></li>
+            <li><a href="#snake"><i class="fas fa-gamepad"></i> Snake</a></li>
+        </ul>
+        <div class="system-status">
+            <span class="status-dot"></span> Online
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main class="container" id="main-interface">
+        
+        <!-- HERO -->
+        <header class="hero">
+            <div class="hero-content">
+                <h1 class="glitch" data-text="julianOS">julianOS</h1>
+                <p class="typing-effect">"Estudiante en Software. Futuro Líder."</p>
+                <div class="hero-buttons">
+                    <a href="#kernel" class="btn-main">Explorar Sistema</a>
+                    <a href="#snake" class="btn-secondary">Jugar Snake</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- 2. KERNEL -->
+        <section id="kernel" class="section">
+            <div class="section-header">
+                <h2><i class="fas fa-microchip"></i> Núcleo del Sistema</h2>
+                <div class="line"></div>
+            </div>
+            <div class="kernel-grid">
+                <div class="cpu-visual">
+                    <div class="cpu-fan"></div>
+                    <div class="cpu-core">JULIAN</div>
+                    <div class="stats">
+                        <div class="stat-row"><span>Empatía:</span> <div class="bar"><div class="fill" style="width:95%"></div></div></div>
+                        <div class="stat-row"><span>Lógica:</span> <div class="bar"><div class="fill" style="width:90%"></div></div></div>
+                        <div class="stat-row"><span>Código:</span> <div class="bar"><div class="fill" style="width:85%"></div></div></div>
+                    </div>
+                </div>
+                <div class="kernel-info">
+                    <p class="quote">"Programado para entender antes de hablar y construir antes de liderar."</p>
+                    <ul class="kernel-list">
+                        <li><i class="fas fa-check-circle"></i> Escucha activa avanzada</li>
+                        <li><i class="fas fa-check-circle"></i> Motor de análisis estratégico</li>
+                        <li><i class="fas fa-check-circle"></i> Aprendizaje continuo (Student Mode)</li>
+                        <li><i class="fas fa-check-circle"></i> Carisma social integrado</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SKILLS (APPS) -->
+        <section id="apps" class="section">
+            <div class="section-header">
+                <h2><i class="fas fa-th-large"></i> Habilidades Instaladas</h2>
+                <div class="line"></div>
+            </div>
+            
+            <div class="tabs">
+                <button class="tab-btn active" onclick="openTab('social')">Soft Skills</button>
+                <button class="tab-btn" onclick="openTab('tech')">Hard Skills</button>
+            </div>
+
+            <div id="social" class="tab-content active">
+                <div class="apps-grid">
+                    <div class="app-card">
+                        <i class="fas fa-users app-icon"></i>
+                        <h3>Social Connect</h3>
+                        <p>Capacidad de hacer amigos y networking.</p>
+                    </div>
+                    <div class="app-card">
+                        <i class="fas fa-brain app-icon"></i>
+                        <h3>Empathy Engine</h3>
+                        <p>Comprensión profunda de personas.</p>
+                    </div>
+                    <div class="app-card">
+                        <i class="fas fa-sync app-icon"></i>
+                        <h3>TeamSync</h3>
+                        <p>Trabajo en equipo optimizado.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tech" class="tab-content">
+                <div class="apps-grid">
+                    <div class="app-card">
+                        <i class="fas fa-laptop-code app-icon"></i>
+                        <h3>Estudiante en Software</h3>
+                        <p>Ingeniería de Software (En progreso).<br>HTML, CSS, Python, Lógica.</p>
+                    </div>
+                    <div class="app-card">
+                        <i class="fas fa-gavel app-icon"></i>
+                        <h3>Debate Pro</h3>
+                        <p>Argumentación estratégica y lógica.</p>
+                    </div>
+                    <div class="app-card">
+                        <i class="fas fa-brain app-icon"></i>
+                        <h3>Logic Builder</h3>
+                        <p>Análisis estructurado y resolución de problemas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. BALANCE & ENERGY -->
+        <section id="balance" class="section">
+            <div class="section-header">
+                <h2><i class="fas fa-heartbeat"></i> Mantenimiento del Sistema</h2>
+                <div class="line"></div>
+            </div>
+            
+            <div class="balance-container">
+                <!-- Energía -->
+                <div class="energy-panel">
+                    <h3>🔋 Nivel de Energía</h3>
+                    <div class="energy-bar-container">
+                        <div class="energy-bar" style="width: 75%; background: linear-gradient(90deg, #ffea00, #ff003c);"></div>
+                    </div>
+                    <p class="energy-status">Estado actual: A veces me exijo demasiado.</p>
+                    <p class="energy-desc">
+                        "Cuando quiero que todo salga perfecto, me presiono más de la cuenta. 
+                        Estoy aprendiendo a trabajar fuerte sin olvidarme de descansar."
+                    </p>
+                </div>
+
+                <!-- Mejoras -->
+                <div class="upgrades-panel">
+                    <h3>🔄 En proceso de mejora</h3>
+                    <div class="upgrade-list">
+                        <div class="upgrade-item">
+                            <span>Procrastinación</span>
+                            <span class="status-badge improving">En mejora</span>
+                        </div>
+                        <div class="upgrade-item">
+                            <span>Pereza para leer</span>
+                            <span class="status-badge training">En entrenamiento</span>
+                        </div>
+                        <div class="upgrade-item">
+                            <span>Estrés</span>
+                            <span class="status-badge learning">Aprendiendo a gestionarlo</span>
+                        </div>
+                        <div class="upgrade-item">
+                            <span>Distracción</span>
+                            <span class="status-badge working">Trabajando en enfoque</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. ROADMAP (CORTO/MEDIANO/LARGO PLAZO) -->
+        <section id="roadmap" class="section">
+            <div class="section-header">
+                <h2><i class="fas fa-map-signs"></i> Línea de Tiempo</h2>
+                <div class="line"></div>
+            </div>
+            
+            <div class="timeline-minimal">
+                <!-- Item 1 - Corto Plazo -->
+                <div class="timeline-item active">
+                    <div class="timeline-marker glowing"></div>
+                    <div class="timeline-card active-card">
+                        <div class="timeline-year">CORTO PLAZO</div>
+                        <div class="timeline-label">BASE</div>
+                        <h3>Ingeniería de Software</h3>
+                        <p>Campuslands</p>
+                        <div class="timeline-desc">Formación técnica y primeros pasos profesionales.</div>
+                    </div>
+                </div>
+
+                <!-- Item 2 - Mediano Plazo -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-year">MEDIANO PLAZO</div>
+                        <div class="timeline-label">EXPANSIÓN</div>
+                        <h3>Graduación & Empleo</h3>
+                        <p>Full Stack Developer</p>
+                        <div class="timeline-desc">Inicio de carrera profesional y estabilidad financiera.</div>
+                    </div>
+                </div>
+
+                <!-- Item 3 - Largo Plazo -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-year">LARGO PLAZO</div>
+                        <div class="timeline-label">ENTERPRISE</div>
+                        <h3>Empresa Internacional</h3>
+                        <p>Founder & CEO</p>
+                        <div class="timeline-desc">Construcción de imperio y alto impacto global.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. SNAKE GAME -->
+        <section id="snake" class="section">
+            <div class="section-header">
+                <h2><i class="fas fa-gamepad"></i> Snake Game</h2>
+                <div class="line"></div>
+            </div>
+            <div class="game-container">
+                <div class="game-info">
+                    <span>Score: <span id="score">0</span></span>
+                    <span>High Score: <span id="high-score">0</span></span>
+                </div>
+                <canvas id="gameCanvas" width="400" height="400"></canvas>
+                <div class="game-controls">
+                    <p>Usa <strong>W A S D</strong> para moverte</p>
+                    <button class="btn-main" onclick="startGame()">Iniciar Juego</button>
+                    <button class="btn-secondary" onclick="pauseGame()">Pausar</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>"No es solo un sistema. Es una arquitectura en construcción."</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p class="copyright">© 2024 julianOS Systems. All Rights Reserved.</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
